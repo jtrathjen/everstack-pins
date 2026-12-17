@@ -16,11 +16,11 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  # Two jobs, as in GitHub's own Pages template: the deploy job starts only after the build job has
+  # finished and its upload is saved. Run in one job, deploy-pages now and then could not find the
+  # upload yet ("No artifacts named github-pages were found") and the run failed with nothing wrong.
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v5
@@ -29,5 +29,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait a minute before trying the deploy again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      # One more try. If this one fails too, the run fails and GitHub sends the usual email.
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
