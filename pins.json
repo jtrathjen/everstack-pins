@@ -79,6 +79,24 @@
    "publish_after": "2026-11-12"
   },
   {
+   "id": "p34-budget-payoff-check-ins",
+   "board": "budget",
+   "title": "Debt Payoff Spreadsheet With Monthly Check-Ins: Update Balances, See Each Payoff Month",
+   "description": "Start the year with every debt on one sheet: balance, APR and minimum from your statements, then a snowball or avalanche order and an estimated payoff month for each. Each month, add a check-in row with your new balances and the plan picks up from there. Interest is estimated monthly at APR / 12, so your lender's numbers will differ. Excel with a Google Sheets copy. Payoff Date Finder, $8. For planning only, not financial advice. #DebtPayoff #DebtSnowball #BudgetSpreadsheet",
+   "link": "https://everstackstudio.com/money/payoff-date-finder?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p34-budget-payoff-check-ins",
+   "alt_text": "The Debts tab: four fictional debts with balance, APR and minimum payment, and each debt's snowball, avalanche and plan order.",
+   "publish_after": "2026-12-21"
+  },
+  {
+   "id": "p37-budget-christmas-jar",
+   "board": "budget",
+   "title": "Christmas Sinking Fund Spreadsheet: Set Aside for Next December a Little Each Payday",
+   "description": "Give next Christmas its own jar: enter a target and a December due date, and it counts your paydays left and shows what to set aside on each one. Add jars for your other yearly costs too. Works with weekly, every-2-weeks, twice-a-month or monthly pay. Excel with a Google Sheets copy. Sinking Fund Jars, $6. A set-aside is arithmetic on your targets and dates, not an instruction to move money. #SinkingFunds #ChristmasBudget #BudgetSpreadsheet",
+   "link": "https://everstackstudio.com/money/sinking-fund-jars?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p37-budget-christmas-jar",
+   "alt_text": "The Jars tab above the Deposits tab in Google Sheets: six fictional jars with target, due date, paydays left and what to set aside each payday, and three logged deposits.",
+   "publish_after": "2026-12-24"
+  },
+  {
    "id": "p28-egg-cost-per-dozen",
    "board": "egg",
    "title": "Chicken Tracker Spreadsheet: Egg Log With Lay Rate and Three Costs per Dozen Each Month",
@@ -104,6 +122,15 @@
    "link": "https://everstackstudio.com/home/egg-money-ledger?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p30-egg-by-group",
    "alt_text": "Summary by group for a fictional flock: chickens, ducks and quail with eggs, lay rate, feed per dozen and egg value at the owner's own price per dozen, set against feed. Other animals shows feed only.",
    "publish_after": "2026-11-13"
+  },
+  {
+   "id": "p36-egg-month-by-month",
+   "board": "egg",
+   "title": "Backyard Chicken Record Keeping Spreadsheet: Start the New Year's Egg Log, Feed and Costs",
+   "description": "Start the new year with one place for your flock's records: eggs, feed and costs by group for chickens, ducks and quail, a health and care log, and five printable barn sheets for the coop. Monthly lay rate and three costs per dozen, worked out from your own numbers. Excel with a Google Sheets copy. Egg Money Ledger, $9. For record-keeping only, with no comparison to store prices. #BackyardChickens #ChickenKeeping #EggLog",
+   "link": "https://everstackstudio.com/home/egg-money-ledger?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p36-egg-month-by-month",
+   "alt_text": "Egg Money Ledger title image: the Summary tab with ten months of a fictional flock's eggs, dozens, lay rate and three costs per dozen, labeled Excel, Google Sheets copy and printable barn sheets.",
+   "publish_after": "2026-12-23"
   },
   {
    "id": "p01-holiday-one-page",
@@ -185,6 +212,15 @@
    "link": "https://everstackstudio.com/money/holiday-budget-gift-planner?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p33-holiday-thanksgiving-line",
    "alt_text": "The tracker's Budget tab: eight categories, including food and hosting, with planned, spent, left and an On track status, using a fictional example.",
    "publish_after": "2026-11-14"
+  },
+  {
+   "id": "p35-holiday-january-review",
+   "board": "holiday",
+   "title": "Christmas Spending Review: Compare Planned vs Spent and Work Out a Monthly Set-Aside for Next Year",
+   "description": "After the holidays, see where the money went: the January review compares what you planned with what you spent in each category and works out a monthly set-aside for next year. Six printable pages, including the January review, plus an Excel tracker with a Google Sheets copy. Holiday Budget & Gift Planner, $9. It totals only the budgets and prices you enter; the set-aside is arithmetic, not a savings recommendation. #HolidayBudget #ChristmasBudget #JanuaryBudget",
+   "link": "https://everstackstudio.com/money/holiday-budget-gift-planner?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p35-holiday-january-review",
+   "alt_text": "The six pages of the printable planner: holiday budget, gift list, gift list continued, cards and events, food and hosting, and January review.",
+   "publish_after": "2026-12-26"
   },
   {
    "id": "p07-work-every-line",
