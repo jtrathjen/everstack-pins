@@ -97,6 +97,33 @@
    "publish_after": "2026-12-24"
   },
   {
+   "id": "p38-budget-bundle-plan-page",
+   "board": "budget",
+   "title": "Household Budget Spreadsheet Bundle: Sinking Funds, Paychecks and Debt Payoff on One Plan Page",
+   "description": "Three budget spreadsheets for Excel and Google Sheets (Sinking Fund Jars, Payday Lineup, Payoff Date Finder) and a plan page that shows all three together: what to set aside on your next payday, short paychecks ahead and an estimated payoff month. The plan page runs in Google Chrome on a computer and reads your files in the browser; nothing is uploaded. Includes the Couples Money Meeting System. $39. For planning only, not financial advice. #BudgetSpreadsheet #SinkingFunds #MoneyPlanning",
+   "link": "https://everstackstudio.com/money/household-money-plan-bundle?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p38-budget-bundle-plan-page",
+   "alt_text": "The Household Money Plan page with fictional data: four summary tiles (set aside on the next payday, short paychecks ahead, estimated final payoff month, checks) above six savings jars with progress bars and what to set aside each payday.",
+   "publish_after": "2026-12-28"
+  },
+  {
+   "id": "p40-budget-bundle-paychecks-payoff",
+   "board": "budget",
+   "title": "Paycheck and Debt Payoff Spreadsheets: 26 Paychecks Ahead, Snowball vs Avalanche Side by Side",
+   "description": "See your next 26 paychecks with short ones flagged in copper, beside a debt payoff chart for snowball, avalanche and minimum payments only, each with an estimated payoff month. From the Household Money Plan Bundle: three Excel spreadsheets with Google Sheets copies and a plan page for Chrome on a computer. It never calls one method better. Interest is estimated monthly; verify with your lender. $39. For planning only, not financial advice. #DebtPayoff #PaycheckPlanning #BudgetSpreadsheet",
+   "link": "https://everstackstudio.com/money/household-money-plan-bundle?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p40-budget-bundle-paychecks-payoff",
+   "alt_text": "The Household Money Plan page with fictional data: a chart of 26 paychecks with short ones in copper, beside a debt payoff chart and table comparing snowball, avalanche and minimum payments only.",
+   "publish_after": "2026-12-30"
+  },
+  {
+   "id": "p41-budget-bundle-money-meeting",
+   "board": "budget",
+   "title": "Couples Money Meeting Template: Six Steps for a New Year Money Talk, Beside Your Budget Numbers",
+   "description": "A six-step money meeting on the same page as your numbers: check in, shared snapshot, coming up, goals and decisions, actions with an owner and a date, and close. Notes save in your browser and print as a record. Part of the Household Money Plan Bundle, with sinking fund, paycheck and debt payoff spreadsheets. Only for meetings everyone joins by choice; not therapy or financial advice. The plan page needs Google Chrome on a computer. $39. #CouplesFinance #MoneyMeeting #BudgetSpreadsheet",
+   "link": "https://everstackstudio.com/money/household-money-plan-bundle?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p41-budget-bundle-money-meeting",
+   "alt_text": "The six steps of the money meeting on the Household Money Plan page, from check in to close, with fictional notes and one action with an owner and a date.",
+   "publish_after": "2027-01-01"
+  },
+  {
    "id": "p28-egg-cost-per-dozen",
    "board": "egg",
    "title": "Chicken Tracker Spreadsheet: Egg Log With Lay Rate and Three Costs per Dozen Each Month",
@@ -131,6 +158,15 @@
    "link": "https://everstackstudio.com/home/egg-money-ledger?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p36-egg-month-by-month",
    "alt_text": "Egg Money Ledger title image: the Summary tab with ten months of a fictional flock's eggs, dozens, lay rate and three costs per dozen, labeled Excel, Google Sheets copy and printable barn sheets.",
    "publish_after": "2026-12-23"
+  },
+  {
+   "id": "p39-egg-checks-new-year",
+   "board": "egg",
+   "title": "Chicken Tracker Spreadsheet for the New Year: Egg Log With 21 Checks That Catch Typing Mistakes",
+   "description": "Start the year's egg records in a workbook that checks itself: 21 numbered checks catch mistyped numbers, overlapping egg entries and missing dates, name the row and say what to fix. Track eggs, feed and costs for chickens, ducks and quail, with lay rate and cost per dozen each month, plus five printable barn sheets. Excel with a Google Sheets copy. Egg Money Ledger, $9. For record-keeping only. #ChickenTracker #BackyardChickens #EggLog",
+   "link": "https://everstackstudio.com/home/egg-money-ledger?utm_source=pinterest&utm_medium=social&utm_campaign=pins&utm_content=p39-egg-checks-new-year",
+   "alt_text": "The Egg Money Ledger Checks tab with a fictional example: 21 numbered checks, each with problems found, a status of OK and how to fix it, ending in All checks OK.",
+   "publish_after": "2026-12-29"
   },
   {
    "id": "p01-holiday-one-page",
